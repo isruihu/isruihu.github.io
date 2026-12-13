@@ -23,8 +23,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Rui Hu (胡锐)"
   avatar           : "images/me.png"
-  bio              : "Beijing Jiaotong University"
-  location         : "Beijing, China"
+  bio              : ""
+  location         : ""
   employer         :
   pubmed           : 
   googlescholar    : https://scholar.google.com/citations?user=7vS7uMoAAAAJ&hl=zh-CN
