@@ -18,9 +18,9 @@ redirect_from:
 # 🧑‍🎨 About Me 
 
 <span class='anchor' id='about-me'></span>
-I am a final-year PhD student in Computer Science at the <a href="https://bjtu.edu.cn/">Beijing Jiaotong University</a> <a href="http://adam-bjtu.org/">ADaM Lab</a>, where I am advised by Prof. <a href="https://faculty.bjtu.edu.cn/9129/">Jitao Sang</a>. Prior to starting my PhD, I obtained a Master's degree with a major in Computer Technology from Beijing Jiaotong University and a Bachelor's degree with a major in Software Engineering from <a href="https://www.xtu.edu.cn/">Xiangtan University</a>.
+I received my Ph.D. in Computer Science from the <a href="https://bjtu.edu.cn/">Beijing Jiaotong University</a> <a href="http://adam-bjtu.org/">ADaM Lab</a>, where I was advised by Prof. <a href="https://faculty.bjtu.edu.cn/9129/">Jitao Sang</a>. Prior to my Ph.D., I earned a Bachelor’s degree in Software Engineering from <a href="https://www.xtu.edu.cn/">Xiangtan University</a>.
 
-My research interest includes multimodal large language model and reliable machine learning.
+My research interests include multimodal large language models and reliable machine learning.
 
 # 📆 News
 
